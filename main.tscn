@@ -1,0 +1,23 @@
+[gd_scene load_steps=3 format=3 uid="uid://br51ey5b7ibgy"]
+
+[ext_resource type="Script" path="res://graph.gd" id="1_r6vlc"]
+[ext_resource type="Script" path="res://camera_2d.gd" id="2_ualk1"]
+
+[node name="Main" type="Node2D"]
+
+[node name="Graph" type="Node2D" parent="."]
+position = Vector2(571, 319)
+script = ExtResource("1_r6vlc")
+time_step_seconds = 7.17
+
+[node name="CanvasLayer" type="CanvasLayer" parent="Graph"]
+
+[node name="Label" type="Label" parent="Graph/CanvasLayer"]
+offset_left = 12.0
+offset_right = 58.0
+offset_bottom = 23.0
+text = "Here will be debug text"
+
+[node name="Camera2D" type="Camera2D" parent="."]
+anchor_mode = 0
+script = ExtResource("2_ualk1")
